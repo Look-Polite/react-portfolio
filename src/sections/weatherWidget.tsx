@@ -24,7 +24,7 @@ function WeatherWidget(){
     getLocation()
   }, [])
 
-    const { location: cityResult, loadingCity, errorCity}  = useCityName(
+    const { location: cityResult, loadingCity}  = useCityName(
     lat ?? 0,
     lon ?? 0
   )

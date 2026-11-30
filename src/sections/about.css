@@ -10,21 +10,20 @@
 @media (max-width: 1008px) {
     .aboutWrapper {
         grid-template-columns: 1fr;
-        margin: 20vw;
+        margin: 5vw;
         margin-bottom: 0px;
         gap: 10px;
     }
     
     .aboutContent{
-        margin-left: 0px;
-        margin: 20vw;
-        margin-bottom: 0px;
+        margin: 0px;
     }
 }
 
 .image{
     background-color: blue;
     z-index: 1;
+    margin: 5vw;
     border-radius: 50px;
     overflow: hidden;
     object-fit: fill;
